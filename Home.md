@@ -5,6 +5,10 @@ Welcome to the walleos wiki!
 
 I am planning for the Walle OS development.
 
+## 目标
+1. 实现一个简单多任务内核，在上面可以运行的一个俄罗斯方块；
+1. 实现一个加强版的多任务内核，支持无线网络，可以通过命令行收发微博；
+
 ## 参考书籍
 1. The design of the unix operating system
 
