@@ -14,3 +14,7 @@ Books:
 3. [Operating System Development Series](http://brokenthorn.com/Resources/OSDevIndex.html)
 
 4. 自己动手写操作系统
+
+## 学习日记
+***
+2012-8-22 搞明白了进程调度的实现机制，不是通过一个调度器进程，而是通过时钟中断；
