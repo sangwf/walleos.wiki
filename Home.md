@@ -29,3 +29,4 @@ I am planning for the Walle OS development.
 1. 微群：http://q.weibo.com/2069706
 1. QQ群：16641638
 1. 邮箱：sangwf@gmail.com
+1. 论坛：http://www.oldlinux.org/oldlinux/index.php
