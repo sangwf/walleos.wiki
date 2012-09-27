@@ -19,7 +19,7 @@ I am planning for the Walle OS development.
 4. 自己动手写操作系统 （本来想买，可是已经找不到卖的地方了，有[电子版](http://pan.baidu.com/share/link?shareid=69075&uk=2667868178)）
 
 ## 知识点
-* [学习过程中的知识点总结](https://github.com/sangwf/walleos/wiki/%E7%9F%A5%E8%AF%86%E7%82%B9)
+* [那些年，让我困惑的知识点](https://github.com/sangwf/walleos/wiki/%E7%9F%A5%E8%AF%86%E7%82%B9)
 
 ## 学习日志
 * 2012-9-21 事实证明我对实模式到保护模式的理解还是不够彻底的，在咨询了一些专业人士之后，总算彻底搞明白了。写了一篇文章：《从实模式到保护模式那令人激动的一跳》http://hi.baidu.com/sangwf/item/dc50b73f11bf7ec02e8ec29c
