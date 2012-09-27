@@ -23,7 +23,8 @@ I am planning for the Walle OS development.
 * 2012-9-17 终于搞定了从实模式到保护模式的jmp，这个问题困扰我很久了。
 * 2012-8-25 学习了完全剖析的第四章，写了一篇关于多任务实现机制的文章：http://hi.baidu.com/sangwf/item/4d8b3a8e3d515c57e63d19b8
 * 2012-8-22 搞明白了进程调度的实现机制，不是通过一个调度器进程，而是通过时钟中断；
-
+## 知识点
+* [学习过程中的知识点总结](https://github.com/sangwf/walleos/wiki/%E7%9F%A5%E8%AF%86%E7%82%B9)
 ## 交流方式
 1. 新浪微博：http://weibo.com/sangwf
 1. 微群：http://q.weibo.com/2069706
