@@ -12,7 +12,7 @@ I am planning for the Walle OS development.
 ## 参考书籍
 1. The design of the unix operating system
 
-2. Linux内核完全剖析（基于linux 0.12）
+2. Linux内核完全剖析（基于linux 0.12）（我买的是正式版的，如果不想买，有[电子版](http://pan.baidu.com/share/link?shareid=69074&uk=2667868178)）
 
 3. [Operating System Development Series](http://brokenthorn.com/Resources/OSDevIndex.html)
 
