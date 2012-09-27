@@ -16,7 +16,7 @@ I am planning for the Walle OS development.
 
 3. [Operating System Development Series](http://brokenthorn.com/Resources/OSDevIndex.html)
 
-4. 自己动手写操作系统
+4. 自己动手写操作系统 （本来想买，可是已经找不到卖的地方了，有[电子版](http://pan.baidu.com/share/link?shareid=69075&uk=2667868178)）
 
 ## 知识点
 * [学习过程中的知识点总结](https://github.com/sangwf/walleos/wiki/%E7%9F%A5%E8%AF%86%E7%82%B9)
