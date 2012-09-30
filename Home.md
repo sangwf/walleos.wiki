@@ -6,7 +6,7 @@ Welcome to the walleos wiki!
 I am planning for the Walle OS development.
 
 ## 目标
-1. 实现一个简单多任务内核，运行两个任务，分别在屏幕上打印自己的一个变量count的二进制数值；
+1. 实现一个简单多任务内核，运行两个任务，分别在屏幕上打印自己的一个变量count的二进制数值；(20120930已完成！)
 1. 实现一个加强版的多任务内核，支持无线网络（先实现有线网络版的），可以通过命令行收发微博；
 
 ## 参考书籍
@@ -22,6 +22,7 @@ I am planning for the Walle OS development.
 * [那些年，让我困惑的知识点](https://github.com/sangwf/walleos/wiki/%E7%9F%A5%E8%AF%86%E7%82%B9)
 
 ## 学习日志
+* 2012-9-30 walleos 1.0终于完成，效果图：http://pan.baidu.com/share/link?shareid=71624&uk=2667868178
 * 2012-9-27 终于解决了困扰了几天的jmp TSS1_SEL:0x0失败的问题，是因为TSS1的字段长度写错了，将dd误写成了dw，效果图见：http://pan.baidu.com/share/link?shareid=69206&uk=2667868178。
 * 2012-9-21 事实证明我对实模式到保护模式的理解还是不够彻底的，在咨询了一些专业人士之后，总算彻底搞明白了。写了一篇文章：《从实模式到保护模式那令人激动的一跳》http://hi.baidu.com/sangwf/item/dc50b73f11bf7ec02e8ec29c
 * 2012-9-17 终于搞定了从实模式到保护模式的jmp，这个问题困扰我很久了。
