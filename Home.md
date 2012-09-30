@@ -1,7 +1,5 @@
 Welcome to the walleos wiki!
 
-![最新效果图](http://pan.baidu.com/share/link?shareid=71624&uk=2667868178)
-
 ***
 
 
