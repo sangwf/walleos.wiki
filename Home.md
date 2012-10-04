@@ -13,7 +13,8 @@ I am planning for the Walle OS development.
 1. 实现对中文字符显示的支持；
 1. 实现通过命令行收发新浪微博；
 1. 实现无线网络的支持；
-1. 移植到htc g2手机上面，可以通过wifi收发微博。（2012年底农历春节前实现）
+1. 移植到htc g2手机上面，可以通过wifi收发微博；（计划2012年底农历春节前实现）
+1. 实现对百度PCS的操作，除了操作系统本身，剩下的数据都保存到PCS上面。
 
 ## 参考书籍
 1. The design of the unix operating system （国内没有正版的卖，我在淘宝买了一个影印版，纸质比较差。有[电子版](http://pan.baidu.com/share/link?shareid=69102&uk=2667868178)）
