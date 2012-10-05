@@ -7,7 +7,7 @@ I am planning for the Walle OS development.
 
 ## 目标
 1. 实现一个简单多任务内核，运行两个任务，分别在屏幕上打印自己的一个变量count的二进制数值；(20120930已完成！)
-1. 实现一个简单的shell，可以通过键盘输入并显示到屏幕，支持回车换行，屏幕满后下移滚屏，通过控制键实现清屏和移动光标；
+1. 实现一个简单的shell，可以通过键盘输入并显示到屏幕，支持回车换行，屏幕满后下移滚屏，通过控制键实现清屏和移动光标；(20121005已完成！)
 1. 在屏幕的右下角实现显示一个时钟，预计直接用时钟中断实现；
 1. 开发切入到C语言，不在汇编领域挣扎了；
 1. 实现支持有线网络，通过socket调用；
@@ -28,6 +28,7 @@ I am planning for the Walle OS development.
 * [那些年，让我困惑过的知识点](https://github.com/sangwf/walleos/wiki/%E7%9F%A5%E8%AF%86%E7%82%B9)
 
 ## 学习日志
+* 2012-10-05 walleos v1.1已完成，效果图：http://pan.baidu.com/share/link?shareid=75898&uk=2667868178
 * 2012-9-30 walleos 1.0终于完成，效果图：http://pan.baidu.com/share/link?shareid=71624&uk=2667868178
 * 2012-9-27 终于解决了困扰了几天的jmp TSS1_SEL:0x0失败的问题，是因为TSS1的字段长度写错了，将dd误写成了dw，效果图见：http://pan.baidu.com/share/link?shareid=69206&uk=2667868178。
 * 2012-9-21 事实证明我对实模式到保护模式的理解还是不够彻底的，在咨询了一些专业人士之后，总算彻底搞明白了。写了一篇文章：《从实模式到保护模式那令人激动的一跳》http://hi.baidu.com/sangwf/item/dc50b73f11bf7ec02e8ec29c
