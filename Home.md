@@ -29,6 +29,7 @@ I am planning for the Walle OS development.
 * [那些年，让我困惑过的知识点](https://github.com/sangwf/walleos/wiki/%E7%9F%A5%E8%AF%86%E7%82%B9)
 
 ## 学习日志
+* 2012-10-20 写了一篇介绍保护模式的文章，《深入浅出保护模式》http://hi.baidu.com/sangwf/item/7093d43e755b544a3075a193。
 * 2012-10-09 walleos v1.2已完成，支持时钟显示，效果图：http://pan.baidu.com/share/link?shareid=80663&uk=2667868178
 * 2012-10-05 walleos v1.1已完成，效果图：http://pan.baidu.com/share/link?shareid=75898&uk=2667868178
 * 2012-9-30 walleos 1.0终于完成，效果图：http://pan.baidu.com/share/link?shareid=71624&uk=2667868178
