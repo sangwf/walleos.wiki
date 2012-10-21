@@ -18,6 +18,9 @@ I am planning for the Walle OS development.
 1. **移植到htc g2手机上面，可以通过wifi收发微博；（计划2012年底农历春节前实现）**
 1. 实现对百度PCS的操作，除了操作系统本身，剩下的数据都保存到PCS上面。
 1. 鉴于walleos脆弱的输入能力，且没有中文输入法，打算在我的小米手机上开发一个android app，用于向walleos发送远程命令，wallesos将其解释并执行，与本地输入完全一致。
+1. 支持中文字符的显示；
+1. 支持中文字符的输入；
+1. 操作系统也可以分为两个部分，引导部分必须安装在设备上，但操作系统内核，则通过远程网络加载，打造真正的Web OS。
 
 ## 参考书籍
 1. The design of the unix operating system （国内没有正版的卖，我在淘宝买了一个影印版，纸质比较差。有[电子版](http://pan.baidu.com/share/link?shareid=69102&uk=2667868178)）
