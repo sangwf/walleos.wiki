@@ -44,6 +44,6 @@ I am planning for the Walle OS development.
 ## 交流方式
 1. 新浪微博：http://weibo.com/sangwf
 1. 微群：http://q.weibo.com/2069706
-1. QQ群：82616767(已经有150多个成员，几十个的活跃份子)
+1. QQ群：82616767(已经有90多个成员，几十个的活跃份子)
 1. 邮箱：sangwf@gmail.com
 1. 论坛：http://www.oldlinux.org/oldlinux/index.php
