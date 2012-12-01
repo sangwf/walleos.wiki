@@ -31,6 +31,7 @@ I am planning for the Walle OS development.
 * [那些年，让我困惑过的知识点](https://github.com/sangwf/walleos/wiki/%E7%9F%A5%E8%AF%86%E7%82%B9)
 
 ## 学习日志
+* 2012-12-1 写了一篇分析Mach-O执行程序格式的文章《[OS Dev Series] Mach-O文件格式说明及从中提取机器指令》http://hi.baidu.com/sangwf/item/5824a73b51b6f5f62784f40d
 * 2012-10-20 写了一篇介绍保护模式的文章，《深入浅出保护模式》http://hi.baidu.com/sangwf/item/7093d43e755b544a3075a193。
 * 2012-10-09 walleos v1.2已完成，支持时钟显示，效果图：http://pan.baidu.com/share/link?shareid=80663&uk=2667868178
 * 2012-10-05 walleos v1.1已完成，效果图：http://pan.baidu.com/share/link?shareid=75898&uk=2667868178
