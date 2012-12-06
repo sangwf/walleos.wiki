@@ -25,7 +25,7 @@ I am planning for the Walle OS development.
 1. The design of the unix operating system （国内没有正版的卖，我在淘宝买了一个影印版，纸质比较差。有[电子版](http://pan.baidu.com/share/link?shareid=69102&uk=2667868178)）
 2. Linux内核完全剖析（基于linux 0.12）（我买的是正式版的，如果不想买，有[电子版](http://pan.baidu.com/share/link?shareid=69074&uk=2667868178)）
 3. [Operating System Development Series](http://brokenthorn.com/Resources/OSDevIndex.html)
-4. 自己动手写操作系统 （本来想买，可是已经找不到卖的地方了，有[电子版](http://pan.baidu.com/share/link?shareid=69075&uk=2667868178)）
+4. 自己动手写操作系统 （本来想买，可是已经找不到卖的地方了，有[电子版](http://pan.baidu.com/share/link?shareid=69075&uk=2667868178)，它的第二版叫《Orange's：一个操作系统的实现》，[电子版在此](http://pan.baidu.com/share/link?shareid=130792&uk=2667868178)）
 
 ## 知识点
 * [那些年，让我困惑过的知识点](https://github.com/sangwf/walleos/wiki/%E7%9F%A5%E8%AF%86%E7%82%B9)
