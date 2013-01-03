@@ -11,6 +11,7 @@ I am planning for the Walle OS development.
 1. 【20121009已完成】在屏幕的右下角实现显示一个时钟，预计直接用时钟中断实现；（通过读CMOS参数来实现）
 1. 【20121201已完成】开发切入到C语言，不在汇编领域挣扎了；
 1. 【20121216已完成】获取到PCI的配置信息；
+1. 实现一个链接器，用于链接C编译的程序和汇编head.s；
 1. 实现支持有线网络，通过socket调用；
 1. 实现http获取到页面内容并打印出来html；
 1. 实现对中文字符显示的支持；
@@ -33,6 +34,8 @@ I am planning for the Walle OS development.
 * [那些年，让我困惑过的知识点](https://github.com/sangwf/walleos/wiki/%E7%9F%A5%E8%AF%86%E7%82%B9)
 
 ## 学习日志
+* 2013-1-3 写了篇《[OS Dev Series] 如何开始学习开发操作系统》，链接：http://hi.baidu.com/sangwf/item/7bc9f4db7d5ce24cfb5768e3
+* 2012-12-30 写了一篇《[OS Dev Series] 链接器的原理与实现》，链接：http://hi.baidu.com/sangwf/item/af16fc51f66c6c10db163557
 * 2012-12-1 写了一篇分析Mach-O执行程序格式的文章《[OS Dev Series] Mach-O文件格式说明及从中提取机器指令》http://hi.baidu.com/sangwf/item/5824a73b51b6f5f62784f40d
 * 2012-10-20 写了一篇介绍保护模式的文章，《深入浅出保护模式》http://hi.baidu.com/sangwf/item/7093d43e755b544a3075a193。
 * 2012-10-09 walleos v1.2已完成，支持时钟显示，效果图：http://pan.baidu.com/share/link?shareid=80663&uk=2667868178
