@@ -34,6 +34,7 @@ I am planning for the Walle OS development.
 * [那些年，让我困惑过的知识点](https://github.com/sangwf/walleos/wiki/%E7%9F%A5%E8%AF%86%E7%82%B9)
 
 ## 学习日志
+* 2013-1-9 发表文章：[[OS Dev Series] 数据段描述符中的E、D/B、G及Limit四者的关系](http://hi.baidu.com/sangwf/item/782319e6a78c66f6e0a5d4bb)
 * 2013-1-3 写了篇《[OS Dev Series] 如何开始学习开发操作系统》，链接：http://hi.baidu.com/sangwf/item/7bc9f4db7d5ce24cfb5768e3
 * 2012-12-30 写了一篇《[OS Dev Series] 链接器的原理与实现》，链接：http://hi.baidu.com/sangwf/item/af16fc51f66c6c10db163557
 * 2012-12-1 写了一篇分析Mach-O执行程序格式的文章《[OS Dev Series] Mach-O文件格式说明及从中提取机器指令》http://hi.baidu.com/sangwf/item/5824a73b51b6f5f62784f40d
