@@ -35,11 +35,13 @@ I am planning for the Walle OS development.
 3. [Operating System Development Series](http://brokenthorn.com/Resources/OSDevIndex.html)
 4. 自己动手写操作系统 （本来想买，可是已经找不到卖的地方了，有[电子版](http://pan.baidu.com/share/link?shareid=69075&uk=2667868178)，它的第二版叫《Orange's：一个操作系统的实现》，[电子版在此](http://pan.baidu.com/share/link?shareid=130792&uk=2667868178)）
 5. Linkers and Loaders 讲链接器与装载器的好书，研究怎么将多个二进制文件链接到一起去，以及操作系统怎么调用加载它。[电子版在此](http://pan.baidu.com/share/link?shareid=143940&uk=2667868178)
+6. Just for fun，花了90多块钱买的英文原版。[中文电子版在此](http://pan.baidu.com/share/link?shareid=201425&uk=2667868178)
 
 ## 知识点
 * [那些年，让我困惑过的知识点](https://github.com/sangwf/walleos/wiki/%E7%9F%A5%E8%AF%86%E7%82%B9)
 
 ## 学习日志
+* 2013-3-15 写了[Linux诞生记](http://hi.baidu.com/tag/Linux%E8%AF%9E%E7%94%9F%E8%AE%B0/feeds)系列文章。
 * 2013-1-9 发表文章：[[OS Dev Series] 数据段描述符中的E、D/B、G及Limit四者的关系](http://hi.baidu.com/sangwf/item/782319e6a78c66f6e0a5d4bb)
 * 2013-1-3 写了篇《[OS Dev Series] 如何开始学习开发操作系统》，链接：http://hi.baidu.com/sangwf/item/7bc9f4db7d5ce24cfb5768e3
 * 2012-12-30 写了一篇《[OS Dev Series] 链接器的原理与实现》，链接：http://hi.baidu.com/sangwf/item/af16fc51f66c6c10db163557
