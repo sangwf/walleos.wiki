@@ -37,7 +37,7 @@ I am planning for the Walle OS development.
 4. 自己动手写操作系统 （本来想买，可是已经找不到卖的地方了，有[电子版](http://pan.baidu.com/share/link?shareid=69075&uk=2667868178)，它的第二版叫《Orange's：一个操作系统的实现》，[电子版在此](http://pan.baidu.com/share/link?shareid=130792&uk=2667868178)）
 5. Linkers and Loaders 讲链接器与装载器的好书，研究怎么将多个二进制文件链接到一起去，以及操作系统怎么调用加载它。[电子版在此](http://pan.baidu.com/share/link?shareid=143940&uk=2667868178)
 6. Just for fun，花了90多块钱买的英文原版。[中文电子版在此](http://pan.baidu.com/share/link?shareid=201425&uk=2667868178)
-7. 深入理解计算机系统<第2版>
+7. 深入理解计算机系统《第2版》
 
 ## 知识点
 * [那些年，让我困惑过的知识点](https://github.com/sangwf/walleos/wiki/%E7%9F%A5%E8%AF%86%E7%82%B9)
