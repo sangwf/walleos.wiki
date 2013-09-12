@@ -21,6 +21,7 @@ I am planning for the Walle OS development.
 
 ***
 
+1. 实现对EEPROM中的MAC地址的读取；
 1. 实现支持有线网络，通过socket调用；
 1. 实现http获取到页面内容并打印出来html；
 1. 实现对中文字符显示的支持；
