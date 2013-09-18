@@ -51,6 +51,7 @@ I am planning for the Walle OS development.
 * [那些年，让我困惑过的知识点](https://github.com/sangwf/walleos/wiki/%E7%9F%A5%E8%AF%86%E7%82%B9)
 
 ## 学习日志
+* 2013-9-18 写了[Unix系统下的Buffer Cache机制](http://hi.baidu.com/sangwf/item/f1885f8a90d75f2a100ef3bd)文章。
 * 2013-3-15 写了[Linux诞生记](http://hi.baidu.com/tag/Linux%E8%AF%9E%E7%94%9F%E8%AE%B0/feeds)系列文章。
 * 2013-1-9 发表文章：[[OS Dev Series] 数据段描述符中的E、D/B、G及Limit四者的关系](http://hi.baidu.com/sangwf/item/782319e6a78c66f6e0a5d4bb)
 * 2013-1-3 写了篇《[OS Dev Series] 如何开始学习开发操作系统》，链接：http://hi.baidu.com/sangwf/item/7bc9f4db7d5ce24cfb5768e3
