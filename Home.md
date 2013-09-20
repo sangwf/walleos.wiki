@@ -71,6 +71,6 @@
 ## 交流方式
 1. 新浪微博：http://weibo.com/sangwf
 1. 微群：http://q.weibo.com/2069706
-1. QQ群：82616767(已经有130多个成员，几十个活跃份子)
+1. QQ群：82616767 (已经有300多个成员，几十个活跃份子)
 1. 邮箱：sangwf@gmail.com
 1. 论坛：http://www.oldlinux.org/oldlinux/index.php
