@@ -49,6 +49,7 @@ I am planning for the Walle OS development.
 
 ## 知识点
 * [那些年，让我困惑过的知识点](https://github.com/sangwf/walleos/wiki/%E7%9F%A5%E8%AF%86%E7%82%B9)
+* [操作系统的一些概念](https://github.com/sangwf/walleos/wiki/操作系统相关的一些概念)
 
 ## 学习日志
 * 2013-9-18 写了[Unix系统下的Buffer Cache机制](http://hi.baidu.com/sangwf/item/f1885f8a90d75f2a100ef3bd)文章。
