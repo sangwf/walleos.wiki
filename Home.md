@@ -46,8 +46,10 @@
 5. Linkers and Loaders 讲链接器与装载器的好书，研究怎么将多个二进制文件链接到一起去，以及操作系统怎么调用加载它。[电子版在此](http://pan.baidu.com/share/link?shareid=143940&uk=2667868178)
 6. Just for fun，花了90多块钱买的英文原版。[中文电子版在此](http://pan.baidu.com/share/link?shareid=201425&uk=2667868178)
 7. 深入理解计算机系统《第2版》
+
 ## 参考论文
 1. The UNIX Time-Sharing System. http://pdos.csail.mit.edu/6.828/2004/readings/ritchie74unix.pdf。—— Ken Thompson和Dennis M.Ritchie在1974年发表的第一篇关于UNIX的论文。
+
 ## 知识点
 * [那些年，让我困惑过的知识点](https://github.com/sangwf/walleos/wiki/%E7%9F%A5%E8%AF%86%E7%82%B9)
 * [操作系统的一些概念](https://github.com/sangwf/walleos/wiki/操作系统相关的一些概念)
