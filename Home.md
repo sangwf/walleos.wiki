@@ -64,14 +64,14 @@
 * 2012-12-30 写了一篇《[[OS Dev Series] 链接器的原理与实现](http://hi.baidu.com/sangwf/item/af16fc51f66c6c10db163557)》。
 * 2012-12-1 写了一篇分析Mach-O执行程序格式的文章《[[OS Dev Series] Mach-O文件格式说明及从中提取机器指令](http://hi.baidu.com/sangwf/item/5824a73b51b6f5f62784f40d)》。
 * 2012-10-20 写了一篇介绍保护模式的文章，《[深入浅出保护模式](http://hi.baidu.com/sangwf/item/7093d43e755b544a3075a193)》。
-* 2012-10-09 walleos v1.2已完成，支持时钟显示，效果图：http://pan.baidu.com/share/link?shareid=80663&uk=2667868178
-* 2012-10-05 walleos v1.1已完成，效果图：http://pan.baidu.com/share/link?shareid=75898&uk=2667868178
-* 2012-9-30 walleos 1.0终于完成，效果图：http://pan.baidu.com/share/link?shareid=71624&uk=2667868178
-* 2012-9-27 终于解决了困扰了几天的jmp TSS1_SEL:0x0失败的问题，是因为TSS1的字段长度写错了，将dd误写成了dw，效果图见：http://pan.baidu.com/share/link?shareid=69206&uk=2667868178。
-* 2012-9-21 事实证明我对实模式到保护模式的理解还是不够彻底的，在咨询了一些专业人士之后，总算彻底搞明白了。写了一篇文章：《从实模式到保护模式那令人激动的一跳》http://hi.baidu.com/sangwf/item/dc50b73f11bf7ec02e8ec29c
+* 2012-10-09 walleos v1.2已完成，支持时钟显示，[效果图](http://pan.baidu.com/share/link?shareid=80663&uk=2667868178)。
+* 2012-10-05 walleos v1.1已完成，[效果图](http://pan.baidu.com/share/link?shareid=75898&uk=2667868178)
+* 2012-9-30 walleos 1.0终于完成，[效果图](http://pan.baidu.com/share/link?shareid=71624&uk=2667868178)。
+* 2012-9-27 终于解决了困扰了几天的jmp TSS1_SEL:0x0失败的问题，是因为TSS1的字段长度写错了，将dd误写成了dw，[效果图](http://pan.baidu.com/share/link?shareid=69206&uk=2667868178)。
+* 2012-9-21 事实证明我对实模式到保护模式的理解还是不够彻底的，在咨询了一些专业人士之后，总算彻底搞明白了。写了一篇文章：《[从实模式到保护模式那令人激动的一跳](http://hi.baidu.com/sangwf/item/dc50b73f11bf7ec02e8ec29c)》。
 * 2012-9-17 终于搞定了从实模式到保护模式的jmp，这个问题困扰我很久了。
-* 2012-8-25 学习了完全剖析的第四章，写了一篇关于多任务实现机制的文章：http://hi.baidu.com/sangwf/item/4d8b3a8e3d515c57e63d19b8
-* 2012-8-22 搞明白了进程调度的实现机制，不是通过一个调度器进程，而是通过时钟中断；
+* 2012-8-25 学习了完全剖析的第四章，写了一篇关于[多任务实现机制](http://hi.baidu.com/sangwf/item/4d8b3a8e3d515c57e63d19b8)的文章。
+* 2012-8-22 搞明白了进程调度的实现机制，不是通过一个调度器进程，而是通过时钟中断。
 
 ## 交流方式
 1. 新浪微博：http://weibo.com/sangwf
