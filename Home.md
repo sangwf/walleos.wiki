@@ -50,7 +50,7 @@
 7. 深入理解计算机系统《第2版》
 
 ## 参考论文
-1. The UNIX Time-Sharing System. http://pdos.csail.mit.edu/6.828/2004/readings/ritchie74unix.pdf。—— Ken Thompson和Dennis M.Ritchie在1974年发表的第一篇关于UNIX的论文。
+1. [The UNIX Time-Sharing System](http://pdos.csail.mit.edu/6.828/2004/readings/ritchie74unix.pdf) —— Ken Thompson和Dennis M.Ritchie在1974年发表的第一篇关于UNIX的论文。
 
 ## 知识点
 * [那些年，让我困惑过的知识点](https://github.com/sangwf/walleos/wiki/%E7%9F%A5%E8%AF%86%E7%82%B9)
