@@ -55,7 +55,7 @@
 4. 自己动手写操作系统 （本来想买，可是已经找不到卖的地方了，有[电子版](http://pan.baidu.com/share/link?shareid=69075&uk=2667868178)，它的第二版叫《Orange's：一个操作系统的实现》，[电子版在此](http://pan.baidu.com/share/link?shareid=130792&uk=2667868178)）
 5. Linkers and Loaders 讲链接器与装载器的好书，研究怎么将多个二进制文件链接到一起去，以及操作系统怎么调用加载它。[电子版在此](http://pan.baidu.com/share/link?shareid=143940&uk=2667868178)
 6. Just for fun，花了90多块钱买的英文原版。[中文电子版在此](http://pan.baidu.com/share/link?shareid=201425&uk=2667868178)
-7. 深入理解计算机系统《第2版》
+7. 深入理解计算机系统《第2版》[英文电子版](http://pan.baidu.com/s/1CBWkW)
 
 ## 参考论文
 1. [The UNIX Time-Sharing System](http://pdos.csail.mit.edu/6.828/2004/readings/ritchie74unix.pdf) —— Ken Thompson和Dennis M.Ritchie在1974年发表的第一篇关于UNIX的论文。
