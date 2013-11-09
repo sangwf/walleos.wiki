@@ -2,7 +2,7 @@
 
 你打开vi，写下几行代码：
 
-\#include <stdio.h>
+\#include \<stdio.h\>
 
 int main(int argc, char* argv[])
 
