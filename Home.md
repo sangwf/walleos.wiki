@@ -69,6 +69,7 @@
 * [操作系统的一些概念](https://github.com/sangwf/walleos/wiki/操作系统相关的一些概念)
 
 ## 学习日志
+* 2013-11-14 写了[内核态与进程切换](http://hi.baidu.com/sangwf/item/0d285302d9c305f3a0103415)，进一步理解了进程切换是怎么工作的。
 * 2013-11-3 写了[Linux中的栈（Stack）](http://hi.baidu.com/sangwf/item/c8d20a440fea45adde2a9f55)，算是把内核栈与用户栈搞清楚了。
 * 2013-9-25 写了[《The UNIX Time-Sharing System》论文剖析](http://hi.baidu.com/sangwf/item/a724a618f10055ce38cb3072)文章。
 * 2013-9-18 写了[Unix系统下的Buffer Cache机制](http://hi.baidu.com/sangwf/item/f1885f8a90d75f2a100ef3bd)文章。
