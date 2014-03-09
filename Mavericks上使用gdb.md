@@ -1,6 +1,8 @@
 Mac OS最新版（10.9.1）Mavericks上默认已经没有gdb，换成了lldb，两者使用上还有些差异。为了调试vmware，我还是要装一个。
 
-先在http://mirror.bjtu.edu.cn/gnu/gdb/下载了最新版（7.7）的gdb，然后参考链接：ttp://stackoverflow.com/questions/19554439/gdb-missing-in-os-x-mavericks进行安装。
+先在http://mirror.bjtu.edu.cn/gnu/gdb/ 下载了最新版（7.7）的gdb。
+
+然后参考链接：ttp://stackoverflow.com/questions/19554439/gdb-missing-in-os-x-mavericks 进行安装。
 
 使用安装命令：./configure --prefix=/usr/local --enable-targets=x86_64-apple-darwin13.0.0 --enable-64-bit-bfd --disable-werror --build=x86_64-apple-darwin13.0.0 --host=x86_64-apple-darwin13.0.0 --target=x86_64-apple-darwin13.0.0
 
