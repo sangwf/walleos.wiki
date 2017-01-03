@@ -21,4 +21,4 @@ Linus是一个内向的人，站在讲台上做个报告都只会傻笑，情不
 我读许多的邮件，
 这就是Linus的生活。
 
-（待续）
+下一篇：[Linux诞生记（8）](https://github.com/sangwf/walleos/wiki/Linux诞生记（8）)
