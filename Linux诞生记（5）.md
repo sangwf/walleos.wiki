@@ -12,4 +12,4 @@ Linus将自己的电脑内存由4M升级为8M，并且添加了一个浮点协�
 
 由于大量Minix用户开始使用Linux且在Minix新闻组里热烈讨论，这引起了Minix的创始人Andrew S. Tanenbaum的极大不满，并引起了那场著名的口水战。
 
-（待续）
+下一篇：[Linux诞生记（6）](https://github.com/sangwf/walleos/wiki/Linux诞生记（6）)
