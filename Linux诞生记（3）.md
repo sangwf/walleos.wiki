@@ -12,4 +12,4 @@ Ari Lemke助教一定是个乐观主义者，因为连Linus自己都想不到可
 
 Linus把自己的操作系统叫做Linux，当然，他最开始不这么想。Linux对他来说显得过于自恋，他最开始给系统其的名字叫Freax，就是将Freaks（怪胎）的ks改为x，和Unix一样的结尾。当然，这个事情不是很重要，Linus还没有公开发布什么内容，有没有名字都无所谓。这个时候程序员的本性又暴露了，他要去论坛上去炫耀了，当然，会以问问题的方式。
 
-（待续）
+下一篇：[Linux诞生记（4）](https://github.com/sangwf/walleos/wiki/Linux诞生记（4）)
